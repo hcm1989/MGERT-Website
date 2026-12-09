@@ -40,7 +40,7 @@ dotnet watch run
 - `wwwroot/` — static files (CSS, JavaScript, images)
 - `Program.cs` — application entry point and middleware configuration
 
-The original private development repository is available at:
+The original development repository is available at:
 
 **[WebMgert](https://github.com/hcm1989/WebMgert)**
 
